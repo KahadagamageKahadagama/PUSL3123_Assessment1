@@ -1,0 +1,11 @@
+torch>=2.14
+torchvision>=0.29
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+torchinfo
+tqdm
+jupyter
+ipykernel
